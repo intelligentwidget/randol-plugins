@@ -21,7 +21,9 @@ claude plugin install randol-design@randol
 
 Start a new Claude Code session. Use `/mcp` to connect the Randol server shown for the installed plugin. Run `claude plugin list` to check the install.
 
-If GitHub shorthand cannot access the private repository, clone it with your authenticated Git client and pass the clone's absolute path to the marketplace-add command.
+### Install from a local checkout
+
+If marketplace registration cannot clone the private repository or move its checkout into the cache, clone it with your authenticated Git client. From the parent of the clone, use `codex plugin marketplace add ./randol-plugins` or `claude plugin marketplace add ./randol-plugins`, then run the same install command above. Run `git pull` in the clone to pick up marketplace updates.
 
 ## ChatGPT web
 
