@@ -1,6 +1,6 @@
 {
   "name": "randol",
-  "description": "Pilot plugins for working with Randol.",
+  "description": "Plugins for connecting AI assistants to Randol.",
   "owner": {
     "name": "Randol"
   },
