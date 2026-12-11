@@ -1,0 +1,14 @@
+{
+  "name": "randol",
+  "description": "Pilot plugins for working with Randol.",
+  "owner": {
+    "name": "Randol"
+  },
+  "plugins": [
+    {
+      "name": "randol-design",
+      "source": "./plugins/randol-design",
+      "description": "Review Randol Apps and Flows through Randol DesignMCP."
+    }
+  ]
+}

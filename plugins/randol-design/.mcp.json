@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "randol-design": {
+      "type": "http",
+      "url": "https://service.randol.io/platform/design-mcp/mcp",
+      "oauth": {
+        "clientId": "f4062a71-7352-4799-86fb-05bd76a2f3b3"
+      }
+    }
+  }
+}

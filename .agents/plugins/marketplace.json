@@ -1,0 +1,20 @@
+{
+  "name": "randol",
+  "interface": {
+    "displayName": "Randol"
+  },
+  "plugins": [
+    {
+      "name": "randol-design",
+      "source": {
+        "source": "local",
+        "path": "./plugins/randol-design"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
