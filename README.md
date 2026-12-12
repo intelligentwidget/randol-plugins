@@ -65,7 +65,9 @@ Run `hermes mcp login randol-design`, then open a fresh session or reload MCP.
 | Issuer | `https://service.randol.io/platform/design-mcp` |
 | Token endpoint client authentication | `none` |
 
-Use the callback displayed by the hosted client when validating its OAuth settings with the Randol authorization server. The callback from Randol back to the client is separate from the B2C callback into Randol.
+Use the callback displayed by the hosted client when validating its OAuth settings with the Randol authorization server. The callback from Randol back to the client is separate from the External ID callback into Randol.
+
+The public client ID above is for the Randol authorization server. Randol uses a separate External ID application for sign-in; clients do not need its ID or secret.
 
 ## Verify the connection
 
