@@ -51,7 +51,7 @@ mcp_servers:
     url: https://service.randol.io/platform/design-mcp/mcp
     auth: oauth
     oauth:
-      client_id: f4062a71-7352-4799-86fb-05bd76a2f3b3
+      client_id: e270ff06-cd29-4843-a488-7393c680f0bf
 ```
 
 Run `hermes mcp login randol-design`, then open a fresh session or reload MCP.
@@ -61,7 +61,7 @@ Run `hermes mcp login randol-design`, then open a fresh session or reload MCP.
 | Setting | Value |
 |---|---|
 | Streamable HTTP URL | `https://service.randol.io/platform/design-mcp/mcp` |
-| Public OAuth client ID | `f4062a71-7352-4799-86fb-05bd76a2f3b3` |
+| Public OAuth client ID | `e270ff06-cd29-4843-a488-7393c680f0bf` |
 | Issuer | `https://service.randol.io/platform/design-mcp` |
 | Token endpoint client authentication | `none` |
 
