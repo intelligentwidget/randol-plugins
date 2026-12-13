@@ -1,7 +1,7 @@
 {
   "name": "randol-design",
   "version": "0.1.0",
-  "description": "Review Randol Apps and Flows through Randol DesignMCP.",
+  "description": "Build and review Randol services, apps, and flows through Randol MCP.",
   "author": {
     "name": "Randol"
   },

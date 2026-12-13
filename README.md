@@ -73,4 +73,4 @@ The public client ID above is for the Randol authorization server. Randol uses a
 
 Start a fresh session after signing in. Ask **“Use Randol Design to call `app_search` and list the Apps I can access in my Randol workspace.”** Verify the tool ran and its results match the intended tenant. An empty workspace is a valid result if the tool succeeded.
 
-The design review skill uses read-only tools. The connected server can advertise additional tools, and Randol enforces access server-side. You may need to sign in again when the access token expires.
+Use the `randol-design-review` skill to inspect and validate designs. For implementation, ask the assistant to use `randol-authoring` and describe the change you want to make. It can act as a specialist or coordinate as the Architect using the Randol tools available to your session. Randol enforces workspace access server-side. If the access token expires, sign in again and resume the assignment.
