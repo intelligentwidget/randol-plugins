@@ -1,6 +1,6 @@
 {
   "name": "randol-design",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Build and review Randol services, apps, and flows through Randol MCP.",
   "author": {
     "name": "Randol"
@@ -9,14 +9,14 @@
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "Randol Design",
+    "displayName": "Randol",
     "shortDescription": "Build and review in Randol",
     "longDescription": "Connect your Randol account to inspect and update services, apps, and flows with the Randol tools available in your workspace.",
     "developerName": "Randol",
     "category": "Developer Tools",
     "websiteURL": "https://randol.io",
     "defaultPrompt": [
-      "Use Randol Design to list the Apps I can access in my Randol workspace."
+      "Use Randol to list the Apps I can access in my workspace."
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "randol-design": {
+    "randol": {
       "type": "http",
       "url": "https://service.randol.io/platform/design-mcp/mcp",
       "oauth": {

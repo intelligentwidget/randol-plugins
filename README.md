@@ -1,16 +1,16 @@
 # Randol plugins
 
-The Randol plugin marketplace includes **Randol Design**, which connects AI assistants to Randol DesignMCP. Install from GitHub, then sign in with your Randol account to access your workspace.
+The **Randol** plugin connects AI assistants to Randol MCP. Install from GitHub, then sign in with your Randol account to access your workspace.
 
 ## Codex
 
 ```sh
 codex plugin marketplace add intelligentwidget/randol-plugins
 codex plugin add randol-design@randol
-codex mcp login randol-design
+codex mcp login randol
 ```
 
-In the desktop app, open **Plugins**, switch to the **Randol** marketplace, and select **Randol Design**. If prompted, use **Connect** to sign in. Start a new session after installing and connecting.
+In the desktop app, open **Plugins**, switch to the **Randol** marketplace, and select **Randol**. If prompted, use **Connect** to sign in. Start a new session after installing and connecting.
 
 ## Claude Code
 
@@ -27,7 +27,7 @@ If marketplace registration cannot clone the repository or move its checkout int
 
 ## ChatGPT web
 
-In ChatGPT, open **Plugins → Add custom MCP server**. Use **Randol Design** as the name and the server URL and public OAuth client ID below. Choose OAuth with static client credentials and leave the secret empty for the public client. Create and install the plugin in your workspace or as a personal plugin, subject to workspace permissions.
+In ChatGPT, open **Plugins → Add custom MCP server**. Use **Randol** as the name and the server URL and public OAuth client ID below. Choose OAuth with static client credentials and leave the secret empty for the public client. Create and install the plugin in your workspace or as a personal plugin, subject to workspace permissions.
 
 Workspace admins can also import the repository at **Admin → Plugins → Add → Import marketplace**. Use `https://github.com/intelligentwidget/randol-plugins` as the source and leave Path empty. If the imported package is marked **Desktop only**, use the custom MCP server connection in ChatGPT on the web.
 
@@ -47,14 +47,14 @@ Review the prefilled remote MCP configuration, confirm, then authorize the conne
 
 ```yaml
 mcp_servers:
-  randol-design:
+  randol:
     url: https://service.randol.io/platform/design-mcp/mcp
     auth: oauth
     oauth:
       client_id: e270ff06-cd29-4843-a488-7393c680f0bf
 ```
 
-Run `hermes mcp login randol-design`, then open a fresh session or reload MCP.
+Run `hermes mcp login randol`, then open a fresh session or reload MCP.
 
 ## Connection details
 
@@ -71,6 +71,6 @@ The public client ID above is for the Randol authorization server. Randol uses a
 
 ## Verify the connection
 
-Start a fresh session after signing in. Ask **“Use Randol Design to call `app_search` and list the Apps I can access in my Randol workspace.”** Verify the tool ran and its results match the intended tenant. An empty workspace is a valid result if the tool succeeded.
+Start a fresh session after signing in. Ask **“Use Randol to call `app_search` and list the Apps I can access in my workspace.”** Verify the tool ran and its results match the intended tenant. An empty workspace is a valid result if the tool succeeded.
 
 Use the `randol-design-review` skill to inspect and validate designs. For implementation, ask the assistant to use `randol-authoring` and describe the change you want to make. It can act as a specialist or coordinate as the Architect using the Randol tools available to your session. Randol enforces workspace access server-side. If the access token expires, sign in again and resume the assignment.

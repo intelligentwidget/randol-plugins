@@ -7,8 +7,9 @@
   "plugins": [
     {
       "name": "randol-design",
+      "displayName": "Randol",
       "source": "./plugins/randol-design",
-      "description": "Review Randol Apps and Flows through Randol DesignMCP."
+      "description": "Build and review Randol services, apps, and flows."
     }
   ]
 }

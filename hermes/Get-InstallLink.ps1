@@ -2,7 +2,7 @@ param([switch]$Open)
 
 $ErrorActionPreference = 'Stop'
 $manifestPath = Join-Path $PSScriptRoot '../plugins/randol-design/.mcp.json'
-$server = (Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json).mcpServers.'randol-design'
+$server = (Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json).mcpServers.randol
 $config = @{
     url = $server.url
     auth = 'oauth'
@@ -11,7 +11,7 @@ $config = @{
 
 $encoded = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($config))
 $encoded = $encoded.TrimEnd('=').Replace('+', '-').Replace('/', '_')
-$link = "hermes://mcp/install?name=randol-design&config=$encoded"
+$link = "hermes://mcp/install?name=randol&config=$encoded"
 
 if ($Open) {
     Start-Process $link
