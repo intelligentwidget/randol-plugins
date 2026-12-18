@@ -1,6 +1,16 @@
 # Randol plugins
 
-![Randol logo](plugins/randol-design/assets/randol.png)
+<table>
+  <tr>
+    <td align="center"><img src="plugins/randol-design/assets/randol.png" width="48" alt=""><br><strong>Randol MCP</strong></td>
+    <td align="center">←</td>
+    <td align="center"><img src="assets/assistants/claude.svg" width="32" height="32" alt=""><br>Claude</td>
+    <td align="center"><img src="assets/assistants/codex.svg" width="32" height="32" alt=""><br>Codex</td>
+    <td align="center"><img src="assets/assistants/chatgpt.svg" width="32" height="32" alt=""><br>ChatGPT</td>
+    <td align="center"><img src="assets/assistants/github-copilot.svg" width="32" height="32" alt=""><br>GitHub Copilot</td>
+    <td align="center"><img src="assets/assistants/hermes.svg" width="32" height="32" alt=""><br>Hermes Agent</td>
+  </tr>
+</table>
 
 The **Randol** plugin connects AI assistants to Randol MCP. Install from GitHub, then sign in with your Randol account to access your workspace.
 
