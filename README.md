@@ -1,5 +1,7 @@
 # Randol plugins
 
+![Randol logo](plugins/randol-design/assets/randol.png)
+
 The **Randol** plugin connects AI assistants to Randol MCP. Install from GitHub, then sign in with your Randol account to access your workspace.
 
 ## Codex
