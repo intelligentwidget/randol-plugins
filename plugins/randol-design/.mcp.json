@@ -5,6 +5,20 @@
       "url": "https://service.randol.io/platform/design-mcp/mcp",
       "oauth": {
         "clientId": "e270ff06-cd29-4843-a488-7393c680f0bf"
+      },
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://service.randol.io/platform/design-mcp/oauth/authorize",
+            "tokenUrl": "https://service.randol.io/platform/design-mcp/oauth/token",
+            "client": {
+              "mode": "provided",
+              "clientId": "e270ff06-cd29-4843-a488-7393c680f0bf",
+              "tokenEndpointAuthMethod": "none"
+            }
+          }
+        }
       }
     }
   }

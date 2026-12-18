@@ -4,6 +4,8 @@
 
 The **Randol** plugin connects AI assistants to Randol MCP. Install from GitHub, then sign in with your Randol account to access your workspace.
 
+For OpenAI marketplace packaging and submission preparation, see [the submission guide](docs/openai-submission.md).
+
 ## Codex
 
 ```sh

@@ -1,20 +1,27 @@
 {
   "name": "randol-design",
   "version": "0.1.1",
-  "description": "Build and review Randol services, apps, and flows through Randol MCP.",
+  "description": "Connect your Randol workspace to inspect and work with Apps, Flows, and other design artifacts.",
   "author": {
     "name": "Randol"
   },
   "homepage": "https://randol.io",
+  "repository": "https://github.com/intelligentwidget/randol-plugins",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Randol",
     "shortDescription": "Build and review in Randol",
-    "longDescription": "Connect your Randol account to inspect and update services, apps, and flows with the Randol tools available in your workspace.",
+    "longDescription": "Connect your Randol account to find Apps and Flows, inspect saved design artifacts, and validate Flow definitions in your authorized workspace. The Randol MCP server also provides tools that can change workspace artifacts when requested and permitted. Access is limited by your Randol account and selected tenant. A Randol account and access to a workspace are required.",
     "developerName": "Randol",
     "category": "Developer Tools",
+    "capabilities": ["Find Randol Apps", "Review Flow designs", "Validate Flow definitions", "Work with design artifacts"],
     "websiteURL": "https://randol.io",
+    "supportURL": "https://github.com/intelligentwidget/randol-plugins/issues",
+    "privacyPolicyURL": "https://randol.io/privacy",
+    "termsOfServiceURL": "https://randol.io/terms",
+    "composerIcon": "./assets/randol.png",
+    "logo": "./assets/randol.png",
     "defaultPrompt": [
       "Use Randol to list the Apps I can access in my workspace."
     ]
